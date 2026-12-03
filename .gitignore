@@ -1,0 +1,26 @@
+# Secrets — the real env file lives on the Pi (~/.config/aethon/aethon.env),
+# never in this folder. The example stays, it has no values in it.
+aethon.env
+*.env
+!aethon.env.example
+phone.json
+
+# Camera captures — these are photos of a room and the people in it.
+*.jpg
+*.jpeg
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Backups made while editing
+*.bak
+*.bak_*
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

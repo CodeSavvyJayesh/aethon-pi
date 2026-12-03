@@ -1,0 +1,15 @@
+[Unit]
+Description=AETHON voice assistant
+After=pipewire.service pipewire-pulse.service wireplumber.service network-online.target
+Wants=pipewire-pulse.service wireplumber.service
+
+[Service]
+Type=simple
+WorkingDirectory=__APP_DIR__
+ExecStart=__APP_DIR__/.venv/bin/python -u __APP_DIR__/aethon_pi.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target

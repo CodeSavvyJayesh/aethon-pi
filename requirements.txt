@@ -1,0 +1,14 @@
+# Installed by install.sh into .venv (openwakeword itself is installed with --no-deps,
+# because its default Linux dependency tflite-runtime has no wheel for new Python versions)
+google-genai>=1.30
+sounddevice>=0.4.6
+numpy>=1.26
+scipy>=1.11
+onnxruntime>=1.18
+scikit-learn>=1.3
+tqdm
+requests
+
+# ── Presence radar (HLK-LD2450 over USB-TTL) ──
+# Bina iske baaki sab chalta hai, sirf greeting band rehti hai.
+pyserial>=3.5
